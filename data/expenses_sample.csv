@@ -1,0 +1,12 @@
+txn_id,expense_date,employee,category,merchant,payment_mode,amount
+T001,2026-10-03,Asha,Travel,City Cabs,UPI,450
+T002,05/10/2026,Ravi,Office Supplies,Paper House,Cash,"1,250.50"
+T003,2026-10-18,Meena,Food,Tea Point,upi,₹180
+T004,2026-11-02,Asha,Marketing,Print Hub,Card,5600
+T005,2026-11-09,Ravi,Travel,City Cabs,UPI,390
+T006,15/11/2026,Meena,Office Supplies,Paper House,Bank Transfer,2300
+T007,2026-12-01,Asha,Food,Tea Point,Cash,220
+T008,2026-12-12,Ravi,Marketing,Print Hub,card,7400
+T008,2026-12-12,Ravi,Marketing,Print Hub,card,7400
+T009,2026-13-01,Meena,Travel,City Cabs,UPI,300
+T010,2026-12-20,Asha,Travel,City Cabs,UPI,-50
